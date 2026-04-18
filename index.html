@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Journex — Your fitness journey, no bull***.</title>
+  <meta name="description" content="Journex is a fitness and wellness app for gym-goers. Workout tracker, nutrition logging, personalized health news, and community — built for logging mid-set." />
+  <meta property="og:title" content="Journex — Your fitness journey, no bull***." />
+  <meta property="og:description" content="Less noise. More progress. Journex is a fitness and wellness app built for logging mid-set." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://journex.us/" />
+  <meta name="theme-color" content="#faf8f3" />
+  <link rel="icon" href="./sources/logos/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./sources/logos/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <a href="#main" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav" aria-label="Primary">
+    <a href="./index.html" class="nav__brand" aria-label="Journex home">
+      <img src="./sources/logos/favicon.png" alt="" />
+      <span>Journex</span>
+    </a>
+    <div class="nav__links">
+      <a href="./index.html" class="is-active">Home</a>
+      <a href="./support/">Support</a>
+      <a href="./privacy/">Privacy</a>
+      <a href="./terms/">Terms</a>
+    </div>
+    <a class="nav__cta" href="https://apps.apple.com/app/journex/id6758165724" target="_blank" rel="noopener">
+      Download
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+    </a>
+  </nav>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow hero__eyebrow">iOS — App Store</span>
+
+            <h1 class="hero__title reveal-title" aria-label="Your fitness journey, no bull.">
+              <span class="word"><span>Your</span></span>
+              <span class="word"><span><em>fitness</em></span></span>
+              <span class="word"><span><em>journey</em>,</span></span>
+              <br />
+              <span class="word"><span>no</span></span>
+              <span class="word"><span>bull</span></span><span class="word"><span class="redact" aria-hidden="true">****</span></span><span class="word"><span>.</span></span>
+            </h1>
+
+            <p class="hero__sub reveal">
+              A fitness and wellness app built for logging mid-set. Workout tracker, nutrition logging,
+              personalized health news, and community — in one clean, minimal interface.
+            </p>
+
+            <div class="hero__ctas reveal">
+              <a class="btn btn--primary" href="https://apps.apple.com/app/journex/id6758165724" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.5 2.2 2.6 2.2 1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.2-.8-2.2-3.3zm-2.1-6.1c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2z"/></svg>
+                Download on the App Store
+              </a>
+              <a class="btn btn--ghost" href="#features">
+                See how it works
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+
+            <div class="hero__meta reveal" aria-label="Ratings">
+              <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span>Five-star on the App Store</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>Built by Esntl Systems</span>
+            </div>
+          </div>
+
+          <div class="hero__stack" aria-hidden="false">
+            <div class="phone phone--primary">
+              <span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen">
+                <img src="./sources/images/hero-iphone-mockup.png" alt="Journex workout tracker: session cards, set logging, rest timer." />
+              </div>
+            </div>
+            <div class="phone phone--secondary">
+              <span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen">
+                <img src="./sources/images/app-01.png" alt="Journex news feed with Latest, Popular, Saved, and Your Posts filters." />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Less noise. More progress.<span class="sep">/</span>Built for logging mid-set.<span class="sep">/</span>Nutrition made simple.<span class="sep">/</span>Community featured.<span class="sep">/</span>A calmer take on fitness.<span class="sep">/</span></span>
+        <span>Less noise. More progress.<span class="sep">/</span>Built for logging mid-set.<span class="sep">/</span>Nutrition made simple.<span class="sep">/</span>Community featured.<span class="sep">/</span>A calmer take on fitness.<span class="sep">/</span></span>
+      </div>
+    </div>
+
+    <!-- GALLERY — staggered editorial grid -->
+    <section class="gallery" aria-label="App screen walkthrough">
+      <div class="wrap">
+        <header class="gallery__head reveal">
+          <span class="eyebrow">A quieter take on the app</span>
+          <h2 class="gallery__title">Six screens.<br/><em>Zero</em> clutter.</h2>
+          <p class="gallery__copy">
+            Workouts, food, news, and community live in a single, minimal interface.
+            Advanced detail is always available &mdash; never in the way.
+          </p>
+        </header>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--a reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-01.png" alt="Journex News feed with Latest, Popular, Saved, and Your Posts filters." /></div>
+            </div>
+            <figcaption><span class="gallery__num">01</span><strong>News</strong><em>Personalized, quick to scan.</em></figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--b reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-03.png" alt="Journex Nutrition screen with daily macro progress and food log." /></div>
+            </div>
+            <figcaption><span class="gallery__num">02</span><strong>Nutrition</strong><em>Macros without the math.</em></figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--c reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-06.png" alt="Journex food logging form with calories, macros, quantity slider, and meal type." /></div>
+            </div>
+            <figcaption><span class="gallery__num">03</span><strong>Log food</strong><em>Faster than a voice note.</em></figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--d reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-04.png" alt="Journex community chat with posts, likes, and comments." /></div>
+            </div>
+            <figcaption><span class="gallery__num">04</span><strong>Community</strong><em>People who actually train.</em></figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--e reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-05.png" alt="Journex guide discussion with threaded replies." /></div>
+            </div>
+            <figcaption><span class="gallery__num">05</span><strong>Guide thread</strong><em>Clean, threaded replies.</em></figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--f reveal">
+            <div class="phone"><span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-02.png" alt="Journex settings with profile, notifications, export, and subscription tiers." /></div>
+            </div>
+            <figcaption><span class="gallery__num">06</span><strong>Settings</strong><em>Everything where you&rsquo;d expect.</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS / Less noise. More progress. -->
+    <section class="news" id="features">
+      <div class="wrap">
+        <div class="news__inner">
+          <aside class="news__label">
+            <span class="eyebrow">News &amp; reading</span>
+            <h2 class="news__heading">Less noise.<br/>More progress.</h2>
+          </aside>
+
+          <p class="scrub" id="scrub-news">
+            A <em>calmer</em> take on fitness and health news — personalized for you, quick to scan,
+            and simple to save when a story deserves a <em>second look</em>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUTRITION -->
+    <section class="nutrition">
+      <div class="wrap">
+        <div class="nutrition__grid">
+          <div class="nutrition__stack">
+            <div class="phone phone--primary">
+              <span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-03.png" alt="Journex nutrition screen with daily progress, calories and macros, and the food log." /></div>
+            </div>
+            <div class="phone phone--secondary">
+              <span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-06.png" alt="Journex Log Food sheet with calories, macros, quantity slider, and meal type selector." /></div>
+            </div>
+          </div>
+
+          <div class="nutrition__copy-wrap">
+            <span class="eyebrow reveal">Food &amp; macros</span>
+            <h2 class="nutrition__title reveal">Nutrition <em>made</em> simple.</h2>
+            <p class="nutrition__copy reveal">
+              Log meals fast with search, barcode scanning, and clean macro targets. Add custom foods when
+              you need to, and keep your day on track without turning nutrition into a second job.
+            </p>
+
+            <ul class="ticklist reveal">
+              <li>
+                <span class="num">01</span>
+                <span class="txt">Barcode scanning and food search</span>
+                <span class="tag">Fast</span>
+              </li>
+              <li>
+                <span class="num">02</span>
+                <span class="txt">Custom foods for anything the database misses</span>
+                <span class="tag">Flexible</span>
+              </li>
+              <li>
+                <span class="num">03</span>
+                <span class="txt">Daily macro targets and clean totals</span>
+                <span class="tag">Focused</span>
+              </li>
+              <li>
+                <span class="num">04</span>
+                <span class="txt">Designed for one-handed use mid-set</span>
+                <span class="tag">Built-in</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="community">
+      <div class="wrap">
+        <span class="eyebrow reveal" style="color:rgba(250,248,243,0.55)">Forum &amp; people</span>
+        <h2 class="community__title">
+          Community<span class="chip" aria-hidden="true"></span><em>featured.</em>
+        </h2>
+        <p class="community__copy reveal">
+          An in-app forum for people actually training. Posts, comments, likes, and reporting.
+          <em>Chat</em> and connect with nearby users — no algorithmic noise, no rage bait.
+        </p>
+
+        <div class="community__grid">
+          <article class="community__cardphone" aria-hidden="true">
+            <div class="phone">
+              <span class="phone__notch" aria-hidden="true"></span>
+              <div class="phone__screen"><img src="./sources/images/app-04.png" alt="" /></div>
+            </div>
+          </article>
+          <article class="community__card c-card--wide" style="grid-column: span 7;">
+            <span class="meta">Posts</span>
+            <h3>Write, comment, and like.</h3>
+            <p>Journex includes an in-app forum with posts, comments, likes, and reporting tools built directly into the app.</p>
+          </article>
+          <article class="community__card c-card--med" style="grid-column: span 4;">
+            <span class="meta">Verified</span>
+            <h3>Optional badges.</h3>
+            <p>An optional Verified subscription displays a gray checkmark in community contexts.</p>
+          </article>
+          <article class="community__card c-card--sm" style="grid-column: span 3;">
+            <span class="meta">Informant</span>
+            <h3>Creator tier.</h3>
+            <p>A separate creator tier that may include Verified benefits. Creator access can require approval.</p>
+          </article>
+          <article class="community__card c-card--wide" style="grid-column: span 12;">
+            <span class="meta">Moderation</span>
+            <h3>Zero tolerance for abuse.</h3>
+            <p>Report posts and comments directly in-app. We review and act on reports, and we remove content or accounts that violate the guidelines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews">
+      <div class="wrap">
+        <div class="reviews__head">
+          <h2 class="reviews__title reveal">What other <em>people</em> think.</h2>
+          <div class="reviews__ctrl" aria-label="Review carousel controls">
+            <button type="button" data-dir="prev" aria-label="Previous review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" data-dir="next" aria-label="Next review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="reviews__track" role="list">
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">Built for logging mid-set</h3>
+            <p class="review__quote">Journex is the first tracker I&rsquo;ve used that feels designed for the gym, not a spreadsheet.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">Sep 2026</span></div>
+          </article>
+
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">Clean, focused, and surprisingly powerful</h3>
+            <p class="review__quote">The design is minimal in the best way&mdash;nothing extra, nothing confusing.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">Jul 2026</span></div>
+          </article>
+
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">Session cards make it effortless</h3>
+            <p class="review__quote">I like that my workouts live as reusable templates, and completing them creates a log automatically.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">Jul 2026</span></div>
+          </article>
+
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">Great rest timer + training flow</h3>
+            <p class="review__quote">The built-in rest timer and the way sets are marked complete make sessions feel smooth.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">Jul 2026</span></div>
+          </article>
+
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">Nutrition is fast too</h3>
+            <p class="review__quote">The food logging is as clean as the workouts&mdash;barcode scanning, quick search, and custom entries.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">Dec 2026</span></div>
+          </article>
+
+          <article class="review" role="listitem">
+            <div class="review__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h3 class="review__title">A rare &ldquo;do-it-all&rdquo; app that still feels simple</h3>
+            <p class="review__quote">Workouts, food, and even a community tab&mdash;but it doesn&rsquo;t feel bloated.</p>
+            <div class="review__meta"><span>App Store</span><span class="pill">May 2026</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap">
+        <div class="cta__grid">
+          <h2 class="cta__title">Ready when <em>you</em> are.</h2>
+          <a class="cta__btn" href="https://apps.apple.com/app/journex/id6758165724" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.5 2.2 2.6 2.2 1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.2-.8-2.2-3.3zm-2.1-6.1c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2z"/></svg>
+            Download on the App Store
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            Journex.
+            <small>Inspired by 44 in Stockholm, Sweden. Built by Esntl Systems LLC — a quieter take on fitness tracking.</small>
+          </div>
+          <div>
+            <h4>App</h4>
+            <ul>
+              <li><a href="https://apps.apple.com/app/journex/id6758165724" target="_blank" rel="noopener">Download on iOS</a></li>
+              <li><a href="./support/">Support</a></li>
+              <li><a href="https://instagram.com/journexapp" target="_blank" rel="noopener">Instagram &mdash; @journexapp</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="./privacy/">Privacy</a></li>
+              <li><a href="./terms/">Terms</a></li>
+              <li><a href="./support/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#main">Reviews</a></li>
+              <li><a href="./index.html">Home</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>&copy; 2026 Esntl Systems LLC</span>
+          <span>Inspired by 44 — Stockholm, Sweden</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Wrap scrub text in word spans (build-time here via small inline script) -->
+  <script>
+    (function () {
+      var scrub = document.getElementById("scrub-news");
+      if (!scrub) return;
+      // Split text nodes into per-word spans, preserving <em> markup
+      function wrap(node) {
+        if (node.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          node.nodeValue.split(/(\s+)/).forEach(function (chunk) {
+            if (/^\s+$/.test(chunk)) { frag.appendChild(document.createTextNode(chunk)); return; }
+            if (!chunk) return;
+            var s = document.createElement("span");
+            s.className = "w";
+            s.textContent = chunk;
+            frag.appendChild(s);
+          });
+          node.parentNode.replaceChild(frag, node);
+        } else if (node.nodeType === 1) {
+          if (node.tagName === "EM") {
+            // wrap em as a single word
+            var s = document.createElement("span");
+            s.className = "w";
+            s.appendChild(node.cloneNode(true));
+            node.parentNode.replaceChild(s, node);
+            return;
+          }
+          Array.from(node.childNodes).forEach(wrap);
+        }
+      }
+      Array.from(scrub.childNodes).forEach(wrap);
+    })();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
